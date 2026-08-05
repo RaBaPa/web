@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===================== SEO — základní meta tagy ===================== -->
+  <title>RaBaPa — music, events and everything in between</title>
+  <meta name="description" content="RaBaPa is the home for music production label RaBaPa Records, DJ events RaBaPa DJs, and other things I'm into." />
+  <link rel="canonical" href="https://rabapa.com/" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph — jak se web zobrazí při sdílení na sociálních sítích -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RaBaPa" />
+  <meta property="og:title" content="RaBaPa — music, events and everything in between" />
+  <meta property="og:description" content="Home for RaBaPa Records, RaBaPa DJs and more." />
+  <meta property="og:url" content="https://rabapa.com/" />
+  <meta property="og:image" content="https://rabapa.com/assets/og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0e0b1a" />
+
+  <!-- ===================== Fonty a styly ===================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <!-- ===================== Structured data (SEO) =====================
+       JSON-LD pomáhá vyhledávačům pochopit, o co na webu jde. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "RaBaPa",
+    "url": "https://rabapa.com",
+    "sameAs": []
+  }
+  </script>
+</head>
+<body data-page="home">
+
+  <header class="site-header">
+    <div class="wrap">
+      <a href="/" class="logo" aria-label="RaBaPa — homepage">
+        <span class="logo-eq" aria-hidden="true"><span></span><span></span><span></span></span>
+        RABAPA
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="/records.html" data-i18n="nav.records">Records</a></li>
+          <li><a href="/djs.html" data-i18n="nav.djs">DJs</a></li>
+          <li><a href="/more.html" data-i18n="nav.more">More</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" data-lang="cs" aria-pressed="false">CZ</button>
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="hero-eyebrow" data-i18n="hero.eyebrow">Welcome to RaBaPa.com</p>
+
+        <div class="hero-mark" aria-hidden="true">
+          <span class="syll">RA</span><span class="syll">BA</span><span class="syll">PA</span>
+        </div>
+        <h1 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">RaBaPa</h1>
+
+        <p class="lead" data-i18n="hero.lead">
+          This is home to everything around the music I make and play — and over time, other things I care about too.
+        </p>
+      </div>
+    </section>
+
+    <section class="tracklist">
+      <div class="wrap">
+        <h2 data-i18n="tracklist.heading">Pick a section</h2>
+
+        <article class="track -records">
+          <span class="track-num">01</span>
+          <div class="track-body">
+            <h3 data-i18n="track.records.title">RaBaPa Records</h3>
+            <p data-i18n="track.records.desc">Music production, releases and work under the RaBaPa name.</p>
+          </div>
+          <span class="track-arrow" aria-hidden="true">→</span>
+          <a class="track-link" href="/records.html" aria-label="Open RaBaPa Records"></a>
+        </article>
+
+        <article class="track -djs">
+          <span class="track-num">02</span>
+          <div class="track-body">
+            <h3 data-i18n="track.djs.title">RaBaPa DJs</h3>
+            <p data-i18n="track.djs.desc">Events, DJ sets and booking info.</p>
+          </div>
+          <span class="track-arrow" aria-hidden="true">→</span>
+          <a class="track-link" href="/djs.html" aria-label="Open RaBaPa DJs"></a>
+        </article>
+
+        <article class="track -more">
+          <span class="track-num">03</span>
+          <div class="track-body">
+            <h3 data-i18n="track.more.title">More</h3>
+            <p data-i18n="track.more.desc">Space for other topics, coming over time.</p>
+          </div>
+          <span class="track-arrow" aria-hidden="true">→</span>
+          <a class="track-link" href="/more.html" aria-label="Open More"></a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> RaBaPa. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <div class="footer-links">
+        <a href="mailto:info@rabapa.com" data-i18n="footer.contact">Contact</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" data-i18n="footer.instagram">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/i18n.js"></script>
+  <script src="/js/script.js"></script>
+  
+</body>
+</html>

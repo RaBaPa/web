@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>RaBaPa — More</title>
+  <meta name="description" content="Other topics from RaBaPa — more coming soon." />
+  <link rel="canonical" href="https://rabapa.com/more.html" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RaBaPa" />
+  <meta property="og:title" content="RaBaPa — More" />
+  <meta property="og:description" content="Other topics from RaBaPa — more coming soon." />
+  <meta property="og:url" content="https://rabapa.com/more.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0e0b1a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body data-page="more">
+
+  <!-- ======================================================================
+       TOTO JE ŠABLONA. Až budeš chtít přidat nové téma:
+       1) Zkopíruj tento soubor a přejmenuj ho (např. "projekty.html").
+       2) Uprav <title>, meta description a canonical odkaz výše.
+       3) Nahraď obsah v sekci <main> níže vlastním textem.
+       4) V index.html, records.html, djs.html a i18n.js přidej odkaz
+          na novou stránku do navigace, pokud ji chceš mít v menu.
+       5) Přidej novou stránku do sitemap.xml, ať ji najdou vyhledávače.
+       ====================================================================== -->
+
+  <header class="site-header">
+    <div class="wrap">
+      <a href="/" class="logo" aria-label="RaBaPa — homepage">
+        <span class="logo-eq" aria-hidden="true"><span></span><span></span><span></span></span>
+        RABAPA
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="/records.html" data-i18n="nav.records">Records</a></li>
+          <li><a href="/djs.html" data-i18n="nav.djs">DJs</a></li>
+          <li><a href="/more.html" data-i18n="nav.more" aria-current="page">More</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" data-lang="cs" aria-pressed="false">CZ</button>
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page -more">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="kicker" data-i18n="more.kicker">More</p>
+        <h1 data-i18n="more.title">Other topics</h1>
+        <p class="lead" data-i18n="more.lead">
+          This section is set up as a template for anything else you want to cover on the
+          site — another hobby, a project, or personal writing.
+        </p>
+      </div>
+    </section>
+
+    <section class="content">
+      <div class="wrap">
+        <p class="placeholder-note" data-i18n="more.placeholder">
+          This is an empty page template (more.html). Copy it, rename it, and edit the
+          content whenever you want to add a new topic.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> RaBaPa. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <div class="footer-links">
+        <a href="mailto:info@rabapa.com" data-i18n="footer.contact">Contact</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" data-i18n="footer.instagram">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/i18n.js"></script>
+  <script src="/js/script.js"></script>
+  
+</body>
+</html>

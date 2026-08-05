@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>RaBaPa DJs — events & bookings</title>
+  <meta name="description" content="RaBaPa DJs: upcoming events, DJ sets and booking information." />
+  <link rel="canonical" href="https://rabapa.com/djs.html" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RaBaPa" />
+  <meta property="og:title" content="RaBaPa DJs — events & bookings" />
+  <meta property="og:description" content="Upcoming events, DJ sets and booking information." />
+  <meta property="og:url" content="https://rabapa.com/djs.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0e0b1a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PerformingGroup",
+    "name": "RaBaPa DJs",
+    "url": "https://rabapa.com/djs.html"
+  }
+  </script>
+</head>
+<body data-page="djs">
+
+  <header class="site-header">
+    <div class="wrap">
+      <a href="/" class="logo" aria-label="RaBaPa — homepage">
+        <span class="logo-eq" aria-hidden="true"><span></span><span></span><span></span></span>
+        RABAPA
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="/records.html" data-i18n="nav.records">Records</a></li>
+          <li><a href="/djs.html" data-i18n="nav.djs" aria-current="page">DJs</a></li>
+          <li><a href="/more.html" data-i18n="nav.more">More</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" data-lang="cs" aria-pressed="false">CZ</button>
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page -djs">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="kicker" data-i18n="djs.kicker">RaBaPa DJs</p>
+        <h1 data-i18n="djs.title">Events &amp; DJ sets</h1>
+        <p class="lead" data-i18n="djs.lead">
+          Upcoming shows and booking info. This section will fill up as the calendar does.
+        </p>
+      </div>
+    </section>
+
+    <section class="content">
+      <div class="wrap">
+        <h2 data-i18n="djs.events.heading" style="font-family:var(--font-mono);font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--color-muted);margin-bottom:20px;">
+          Upcoming events
+        </h2>
+
+        <div class="grid">
+          <div class="card">
+            <span class="tag">TBA</span>
+            <h3>Event name</h3>
+            <p data-i18n="djs.placeholder">
+              Add upcoming events here — date, venue, ticket link. This card is just a
+              structural example.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content">
+      <div class="wrap">
+        <div class="card">
+          <h3 data-i18n="djs.booking.heading">Booking</h3>
+          <p data-i18n="djs.booking.text" style="margin-bottom:18px;">Interested in booking a set for your event? Get in touch.</p>
+          <a class="btn -primary" href="mailto:booking@rabapa.com" data-i18n="djs.cta">Send an email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> RaBaPa. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <div class="footer-links">
+        <a href="mailto:info@rabapa.com" data-i18n="footer.contact">Contact</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" data-i18n="footer.instagram">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/i18n.js"></script>
+  <script src="/js/script.js"></script>
+  
+</body>
+</html>

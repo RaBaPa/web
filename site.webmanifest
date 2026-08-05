@@ -1,0 +1,15 @@
+{
+  "name": "RaBaPa",
+  "short_name": "RaBaPa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e0b1a",
+  "theme_color": "#0e0b1a",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

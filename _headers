@@ -1,0 +1,26 @@
+# ==========================================================================
+# _headers
+# Tento soubor automaticky rozpozná Cloudflare Pages i Netlify a nastaví
+# podle něj HTTP bezpečnostní hlavičky pro celý web. Nic dalšího není
+# potřeba konfigurovat — stačí soubor nahrát spolu se zbytkem webu.
+# ==========================================================================
+
+/*
+  # Vynutí HTTPS i pro budoucí návštěvy (HSTS)
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+
+  # Content-Security-Policy — řekne prohlížeči, odkud smí web načítat
+  # skripty, styly a fonty. Blokuje typické XSS útoky přes vložený kód.
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+  # Web se nesmí zobrazit v cizím <iframe> (ochrana proti clickjackingu)
+  X-Frame-Options: DENY
+
+  # Prohlížeč nesmí "hádat" typ souboru — omezuje zneužití nahraných souborů
+  X-Content-Type-Options: nosniff
+
+  # Omezí, jaké informace web posílá při odkazování na jiné stránky
+  Referrer-Policy: strict-origin-when-cross-origin
+
+  # Vypne přístup ke kameře/mikrofonu/poloze, které web nepotřebuje
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
